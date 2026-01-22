@@ -2,4 +2,4 @@
 # b = 40
 a = int(input("Enter first number: "))
 b = int(input("Enter second number: "))
-print("sum:", a + b)
+print("addition is :", a + b)
